@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emma's Desktop | Pixel Desktop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="desktop.js" defer></script>
+</head>
+<body>
+  <main class="desktop home-desktop" id="desktop">
+    <nav class="desktop-icons" aria-label="Desktop shortcuts">
+      <button class="desktop-icon" type="button" data-app="gallery" aria-label="Open Gallery">
+        <img src="assets/gallery.png" alt="">
+        <span>Gallery</span>
+      </button>
+      <button class="desktop-icon" type="button" data-app="works" aria-label="Open Works">
+        <img src="assets/works.png" alt="">
+        <span>Works</span>
+      </button>
+      <button class="desktop-icon" type="button" data-app="about-me" aria-label="Open About Me">
+        <img src="assets/about_me.png" alt="">
+        <span>About Me</span>
+      </button>
+      <button class="desktop-icon" type="button" data-app="music" aria-label="Open Music">
+        <img src="assets/music.png" alt="">
+        <span>Music</span>
+      </button>
+    </nav>
+    <div class="window-layer" id="window-layer" aria-live="polite"></div>
+    <div class="minimized-dock" id="minimized-dock" aria-label="Minimized windows"></div>
+  </main>
+</body>
+</html>

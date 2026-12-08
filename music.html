@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Music | Pixel Desktop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- The player is interactive when opened from the desktop (index.html), where desktop.js wires it up. -->
+  <main class="desktop">
+    <nav class="desktop-icons" aria-label="Desktop shortcuts">
+      <a class="desktop-icon" href="gallery.html">
+        <img src="assets/gallery.png" alt="">
+        <span>Gallery</span>
+      </a>
+      <a class="desktop-icon" href="works.html">
+        <img src="assets/works.png" alt="">
+        <span>Works</span>
+      </a>
+      <a class="desktop-icon" href="about-me.html">
+        <img src="assets/about_me.png" alt="">
+        <span>About Me</span>
+      </a>
+      <a class="desktop-icon" href="music.html">
+        <img src="assets/music.png" alt="">
+        <span>Music</span>
+      </a>
+    </nav>
+
+    <section class="window music-window" aria-label="Music player">
+      <header class="title-bar">
+        <h1>Emma's Picks</h1>
+        <a class="close-button" href="index.html" aria-label="Close Music and return home">
+          <img src="assets/close.png" alt="">
+        </a>
+      </header>
+
+      <div class="window-content music-player">
+        <img class="music-cd" src="assets/cd.png" alt="Pink CD artwork">
+
+        <div class="music-now-playing">
+          <h2 class="song-title">Loading playlist...</h2>
+          <p class="song-artist"></p>
+        </div>
+
+        <div class="music-progress">
+          <input type="range" class="music-slider" min="0" max="1000" value="0"
+            aria-label="Song progress" disabled>
+          <div class="music-times">
+            <span class="music-current-time">0:00</span>
+            <span class="music-duration">0:00</span>
+          </div>
+        </div>
+
+        <div class="music-controls">
+          <button class="music-control" type="button" data-action="previous" aria-label="Previous song">
+            <img src="assets/previous.png" alt="">
+          </button>
+          <button class="music-control" type="button" data-action="toggle" aria-label="Play">
+            <img src="assets/play.png" alt="">
+          </button>
+          <button class="music-control" type="button" data-action="next" aria-label="Next song">
+            <img src="assets/next.png" alt="">
+          </button>
+        </div>
+
+        <section class="music-playlist-section" aria-label="Playlist">
+          <h3 class="music-playlist-heading">Playlist</h3>
+          <div class="music-playlist" aria-live="polite">
+            <p class="playlist-status">Loading songs...</p>
+          </div>
+        </section>
+        <audio class="music-audio" preload="metadata"></audio>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
